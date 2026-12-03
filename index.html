@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ryvack64 · El más giga pro</title>
+  <meta name="description" content="Ryvack64: desarrollador de videojuegos apasionado. Creo videojuegos y herramientas para gaming y directos interactivos. Descargas y novedades en GitHub.">
+  <meta name="theme-color" content="#0f0b26">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ryvack64 · El más giga pro">
+  <meta property="og:description" content="Desarrollador de videojuegos y herramientas para gaming. Descarga mis juegos y el launcher R64 Warp Zone en GitHub.">
+  <meta property="og:url" content="https://ryvack64.github.io/">
+  <meta property="og:image" content="https://ryvack64.github.io/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="64x64" href="img/favicon.png?v=20261203014222">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png?v=20261203014222">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=20261203014222">
+  <link rel="preload" href="fonts/bungee.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/press-start-2p.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="img/hero.webp" as="image">
+  <link rel="stylesheet" href="styles.css?v=20261203014222">
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <header class="nav" id="top">
+    <a class="brand" href="#top" aria-label="Ryvack64, inicio">
+      <img src="img/logo-r64.webp" alt="" width="42" height="42">
+      <span class="brand-name logo-name">RYVACK64</span>
+    </a>
+    <nav aria-label="Secciones">
+      <a href="#quien-soy">Quién soy</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#tutoriales">Tutoriales</a>
+      <a href="#descargas">Descargas</a>
+    </nav>
+    <a class="btn btn-coin btn-sm" data-link="github" href="https://github.com/RyVack64" target="_blank" rel="noopener">
+      <svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+      GitHub
+    </a>
+  </header>
+
+  <main id="main">
+    <!-- ── PORTADA ─────────────────────────────────────────────── -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" data-parallax="0.04" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="glyph-rain" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title" class="title">
+            <span class="t-line logo-name">RYVACK64</span>
+          </h1>
+          <p class="tagline pixel"><span id="typed">EL MÁS GIGA PRO</span><span class="caret" aria-hidden="true">_</span></p>
+          <p class="lead">Desarrollador de videojuegos apasionado. Creo <strong>videojuegos</strong> y
+            <strong>herramientas enfocadas al gaming</strong>: juegos interactivos para directos donde tu chat
+            cambia la partida en tiempo real.</p>
+          <div class="cta">
+            <a class="btn btn-coin" data-link="github" href="https://github.com/RyVack64" target="_blank" rel="noopener">Ver mi GitHub</a>
+            <a class="btn btn-ghost" href="#proyectos">Mis proyectos</a>
+          </div>
+          <ul class="hud" aria-label="Estadísticas">
+            <li><span class="pixel">LVL</span><b>64</b></li>
+            <li><span class="pixel">CLASE</span><b>GAME DEV</b></li>
+            <li><span class="pixel">RANGO</span><b class="stars" aria-label="5 estrellas">★★★★★</b></li>
+          </ul>
+        </div>
+        <div class="hero-art">
+          <div class="hero-ring" aria-hidden="true"></div>
+          <img id="hero-ry" class="hero-ry" src="img/hero.webp" width="879" height="957"
+            alt="Ryvack64: personaje de pelo blanco, chaqueta roja y camiseta negra con R64, dando un puñetazo hacia la cámara">
+          <span class="bubble pixel" id="hero-bubble" aria-live="polite">¡GIGA PRO!</span>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#quien-soy" aria-label="Bajar"><span></span></a>
+    </section>
+
+    <div class="ribbon" aria-hidden="true">
+      <div class="ribbon-track">
+        <span>EL MÁS GIGA PRO</span><i>★</i><span>GAME DEV</span><i>★</i><span>HERRAMIENTAS GAMING</span><i>★</i>
+        <span>JUEGOS INTERACTIVOS</span><i>★</i><span>TIKTOK LIVE</span><i>★</i><span>R64</span><i>★</i>
+        <span>EL MÁS GIGA PRO</span><i>★</i><span>GAME DEV</span><i>★</i><span>HERRAMIENTAS GAMING</span><i>★</i>
+        <span>JUEGOS INTERACTIVOS</span><i>★</i><span>TIKTOK LIVE</span><i>★</i><span>R64</span><i>★</i>
+      </div>
+    </div>
+
+    <!-- ── QUIÉN SOY ───────────────────────────────────────────── -->
+    <!-- Mundo de píxeles: Ryvack64 viene de un planeta de píxeles; cubos rebotando detrás del contenido -->
+    <div class="pixel-world">
+    <div class="px-layer" aria-hidden="true"><canvas id="pixels"></canvas></div>
+
+    <section class="section about" id="quien-soy" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <figure class="window reveal">
+          <div class="window-bar"><span></span><span></span><span></span><p class="pixel">AFK_MODE.EXE</p></div>
+          <span class="photo80"><img src="img/ry-cesped.webp?v=6" width="1372" height="784" loading="lazy"
+            alt="Ryvack64 tumbado en el césped con las manos detrás de la cabeza, sonriendo"></span>
+          <figcaption class="clip">Ryvack64, visto por última vez en modo AFK. <span>Fecha: sabrá Dios.</span></figcaption>
+        </figure>
+        <div class="about-copy reveal">
+          <p class="eyebrow pixel">PLAYER 1</p>
+          <h2 id="about-title" class="h2">¿Quién chuchas soy?</h2>
+          <p>Soy <strong>Ryvack64</strong>, desarrollador de videojuegos. Me apasiona crear juegos que se sientan
+            vivos y herramientas que les hagan la vida más fácil a otros creadores.</p>
+          <p>Ahora mismo construyo <strong>juegos interactivos para directos</strong>: los regalos, comentarios y likes
+            de tus viewers lanzan enemigos, poderes y sorpresas dentro del juego. Todo lo publico en GitHub.</p>
+          <div class="stats" aria-label="Habilidades">
+            <div class="stat"><span>Insanidad</span><div class="bar"><i style="--v:97%"></i></div></div>
+            <div class="stat"><span>Locura</span><div class="bar b2"><i style="--v:99%"></i></div></div>
+            <div class="stat"><span>Percepción de la realidad</span><div class="bar b3"><i style="--v:6%"></i></div><b class="pixel max err">ERROR</b></div>
+            <div class="stat"><span>Amor por el postre de Milo</span><div class="bar"><i style="--v:100%"></i></div><b class="pixel max">999%</b></div>
+            <div class="stat"><span>Nivel de giga pro</span><div class="bar b4"><i style="--v:100%"></i></div><b class="pixel max">MAX</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PROYECTOS ───────────────────────────────────────────── -->
+    <section class="section projects" id="proyectos" aria-labelledby="proj-title">
+      <div class="wrap">
+        <p class="eyebrow pixel center">SELECCIONA TU AVENTURA</p>
+        <h2 id="proj-title" class="h2 center">Proyectos</h2>
+        <div class="cards">
+          <article class="card reveal" style="--accent: var(--green)">
+            <div class="card-art art-launcher">
+              <img class="px" src="img/projects/r64-warp-zone.webp" width="780" height="192" loading="lazy" alt="Logo de R64 Warp Zone: una tubería verde con R64">
+            </div>
+            <div class="card-body">
+              <p class="tag pixel">HERRAMIENTA · WINDOWS</p>
+              <h3>R64 Warp Zone</h3>
+              <p>El launcher para mis juegos interactivos. Conecta tu directo de TikTok con el juego sin configurar
+                nada: eliges qué regalo lanza qué cosa por su imagen y listo. Incluye overlay para OBS.</p>
+              <ul class="chips"><li>Plantillas por juego</li><li>Overlay estilo retro</li><li>Puerto por juego</li></ul>
+              <div class="card-cta"><a class="btn btn-coin btn-sm" data-link="launcher" href="https://github.com/RyVack64" target="_blank" rel="noopener">Descargar</a><a class="btn btn-ghost btn-sm" href="#tutoriales" data-tutorial="launcher">Tutorial</a></div>
+            </div>
+          </article>
+          <article class="card reveal" style="--accent: var(--red)">
+            <div class="card-art art-game">
+              <img class="px" src="img/projects/mario-roguelike-r64.webp" width="640" height="360" loading="lazy" alt="Portada de Mario Roguelike R64">
+            </div>
+            <div class="card-body">
+              <p class="tag pixel">VIDEOJUEGO · FAN GAME</p>
+              <h3>Mario Roguelike R64</h3>
+              <p>Niveles aleatorios cada vez más difíciles, salud estilo N64 y un récord que batir. Tus viewers
+                lanzan enemigos, poderes y obstáculos en pleno directo.</p>
+              <ul class="chips"><li>Niveles infinitos</li><li>761 acciones</li><li>Para TikTok LIVE</li></ul>
+              <div class="card-cta"><a class="btn btn-coin btn-sm" data-link="roguelike" href="https://github.com/RyVack64" target="_blank" rel="noopener">Descargar</a><a class="btn btn-ghost btn-sm" href="#tutoriales" data-tutorial="game">Tutorial</a></div>
+            </div>
+          </article>
+          <article class="card card-soon reveal" style="--accent: var(--yellow)">
+            <div class="card-art art-soon">
+              <span class="qblock" aria-hidden="true">?</span>
+            </div>
+            <div class="card-body">
+              <p class="tag pixel">PRÓXIMAMENTE</p>
+              <h3>Más juegos en camino</h3>
+              <p>Hay más juegos interactivos en el horno. Sígueme en GitHub para enterarte el primero cuando salga
+                una release nueva.</p>
+              <a class="btn btn-ghost btn-sm" data-link="github" href="https://github.com/RyVack64" target="_blank" rel="noopener">Seguir en GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TUTORIALES ──────────────────────────────────────────── -->
+    <section class="section tutorials" id="tutoriales" aria-labelledby="tut-title">
+      <div class="wrap">
+        <h2 id="tut-title" class="h2 center">De cero a jugando en 5 minutos</h2>
+        <p class="sub center">Elige un programa y sigue los pasos. Sin rodeos: cada paso es una sola cosa.</p>
+
+        <div class="tabs" role="tablist" aria-label="Tutorial de">
+          <button class="tab" role="tab" id="tab-launcher" aria-controls="tut-launcher" aria-selected="true">
+            <svg class="ic"><use href="icons.svg#plug"/></svg> R64 Warp Zone</button>
+          <button class="tab" role="tab" id="tab-game" aria-controls="tut-game" aria-selected="false" tabindex="-1">
+            <svg class="ic"><use href="icons.svg#gamepad"/></svg> Mario Roguelike R64</button>
+        </div>
+
+        <!-- Launcher -->
+        <div class="tut" id="tut-launcher" role="tabpanel" aria-labelledby="tab-launcher" data-tut>
+          <ol class="tut-steps">
+            <li><button type="button"><span class="n">1</span>Descarga e instala</button></li>
+            <li><button type="button"><span class="n">2</span>Conecta el juego</button></li>
+            <li><button type="button"><span class="n">3</span>Elige qué hace cada regalo</button></li>
+            <li><button type="button"><span class="n">4</span>Pon el overlay en OBS</button></li>
+            <li><button type="button"><span class="n">5</span>¡A tu directo!</button></li>
+          </ol>
+          <div class="tut-stage">
+            <div class="peek" aria-hidden="true"><img src="img/ry-asomado.webp" width="570" height="700" alt="" loading="lazy"></div>
+            <div class="progress"><i></i></div>
+
+            <article class="tut-page">
+              <h3><svg class="ic"><use href="icons.svg#download"/></svg> Descarga e instala</h3>
+              <ol class="todo">
+                <li>Entra en <b>Releases</b> y baja <code>R64-Warp-Zone-Setup-0.1.0.exe</code>.</li>
+                <li>Ábrelo. Windows te avisará porque el programa es nuevo: <b>pruébalo aquí abajo</b>.</li>
+              </ol>
+              <div class="smartscreen" data-smartscreen>
+                <p class="ss-title">Windows protegió su PC</p>
+                <p class="ss-body">Microsoft Defender SmartScreen impidió el inicio de una aplicación no reconocida.</p>
+                <button type="button" class="ss-more">Más información</button>
+                <p class="ss-app" hidden>Aplicación: R64-Warp-Zone-Setup-0.1.0.exe</p>
+                <div class="ss-actions"><button type="button" class="ss-run" hidden>Ejecutar de todas formas</button><button type="button" class="ss-no">No ejecutar</button></div>
+                <p class="ss-ok pixel" hidden><svg class="ic"><use href="icons.svg#check"/></svg> ¡ESO ES! SE INSTALA</p>
+              </div>
+              <a class="btn btn-coin btn-sm" data-link="launcher" href="#" target="_blank" rel="noopener"><svg class="ic"><use href="icons.svg#download"/></svg> Ir a Releases</a>
+            </article>
+
+            <article class="tut-page" hidden>
+              <h3><svg class="ic"><use href="icons.svg#plug"/></svg> Conecta el juego</h3>
+              <ol class="todo">
+                <li>Abre <b>Mario Roguelike R64</b> (déjalo en la portada).</li>
+                <li>En el launcher ve a <b>Juegos</b> y pulsa <b>Probar conexión</b>.</li>
+                <li>Si sale en <b class="ok">verde</b>, ya están conectados. Los dos usan el puerto <code>8765</code>.</li>
+              </ol>
+              <figure class="shot"><img src="img/tutorial/launcher-juegos.webp" width="1280" height="800" loading="lazy" alt="Pantalla Juegos del launcher con la conexión en verde: Mario Roguelike R64 responde en el puerto 8765"></figure>
+            </article>
+
+            <article class="tut-page" hidden>
+              <h3><svg class="ic"><use href="icons.svg#gift"/></svg> Elige qué hace cada regalo</h3>
+              <ol class="todo">
+                <li>El juego ya trae <b>12 reglas listas</b>: puedes empezar sin tocar nada.</li>
+                <li>Para cambiar una: <b>Nueva regla</b> o toca una regla, elige el regalo y luego la acción <b>por su imagen</b>.</li>
+                <li>Pulsa <b>Probar</b> en cualquier regla para verla en el juego sin estar en directo.</li>
+              </ol>
+              <figure class="shot"><img src="img/tutorial/launcher-regla.webp" width="1280" height="800" loading="lazy" alt="Editor de reglas: se elige la acción del juego por su imagen entre 761"></figure>
+            </article>
+
+            <article class="tut-page" hidden>
+              <h3><svg class="ic"><use href="icons.svg#tv"/></svg> Pon el overlay en OBS</h3>
+              <ol class="todo">
+                <li>En <b>Juegos › Overlay</b> pulsa <b>Copiar</b> en la URL.</li>
+                <li>En OBS: <b>Fuente › Navegador</b>, pega la URL, ancho <code>1920</code> y alto <code>1080</code>.</li>
+                <li>En TikTok LIVE Studio: añade una fuente de <b>enlace</b> con la misma URL.</li>
+              </ol>
+              <figure class="shot"><img src="img/tutorial/overlay.webp" width="1100" height="470" loading="lazy" alt="Overlay: tarjetas con cada regalo y lo que provoca; el Bullet Bill salta y sale el nombre del viewer"></figure>
+            </article>
+
+            <article class="tut-page" hidden>
+              <h3><svg class="ic"><use href="icons.svg#play"/></svg> ¡A tu directo!</h3>
+              <ol class="todo">
+                <li>Empieza tu directo en TikTok.</li>
+                <li>En <b>En vivo</b> escribe tu usuario y pulsa <b>Conectar</b>.</li>
+                <li>Cada regalo aparece en la lista y llega al juego al instante. ¡Listo!</li>
+              </ol>
+              <figure class="shot"><img src="img/tutorial/launcher-envivo.webp" width="1280" height="800" loading="lazy" alt="Pantalla En vivo: usuario de TikTok, botón Conectar y la lista de regalos que van llegando"></figure>
+            </article>
+
+            <div class="tut-nav">
+              <button type="button" class="btn btn-ghost btn-sm" data-prev><svg class="ic"><use href="icons.svg#prev"/></svg> Atrás</button>
+              <span class="pixel count">1/5</span>
+              <button type="button" class="btn btn-coin btn-sm" data-next>Siguiente <svg class="ic"><use href="icons.svg#next"/></svg></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Juego -->
+        <div class="tut" id="tut-game" role="tabpanel" aria-labelledby="tab-game" data-tut hidden>
+          <ol class="tut-steps">
+            <li><button type="button"><span class="n">1</span>Descarga y abre</button></li>
+            <li><button type="button"><span class="n">2</span>Los controles</button></li>
+            <li><button type="button"><span class="n">3</span>Cómo se gana</button></li>
+            <li><button type="button"><span class="n">4</span>Tus viewers deciden</button></li>
+          </ol>
+          <div class="tut-stage">
+            <div class="peek" aria-hidden="true"><img src="img/ry-asomado.webp" width="570" height="700" alt="" loading="lazy"></div>
+            <div class="progress"><i></i></div>
+
+            <article class="tut-page">
+              <h3><svg class="ic"><use href="icons.svg#download"/></svg> Descarga y abre</h3>
+              <ol class="todo">
+                <li>Baja <code>Mario-Roguelike-R64-1.0.0.zip</code> de <b>Releases</b>.</li>
+                <li>Descomprímelo donde quieras. <b>No se instala.</b></li>
+                <li>Abre <code>Mario Roguelike R64.exe</code> y pulsa <b>COMENZAR</b>.</li>
+              </ol>
+              <img class="cover px" src="img/projects/mario-roguelike-r64.webp" width="640" height="360" loading="lazy" alt="Portada de Mario Roguelike R64">
+              <a class="btn btn-coin btn-sm" data-link="roguelike" href="#" target="_blank" rel="noopener"><svg class="ic"><use href="icons.svg#download"/></svg> Ir a Releases</a>
+            </article>
+
+            <article class="tut-page" hidden>
+              <h3><svg class="ic"><use href="icons.svg#keyboard"/></svg> Los controles</h3>
+              <p class="hint"><b>Pruébalo:</b> pulsa las teclas en tu teclado (o tócalas aquí).</p>
+              <div class="keys" data-keys>
+                <div class="arrows">
+                  <button type="button" class="key k-up" data-k="ArrowUp" aria-label="Flecha arriba">↑</button>
+                  <button type="button" class="key" data-k="ArrowLeft" aria-label="Flecha izquierda">←</button>
+                  <button type="button" class="key" data-k="ArrowDown" aria-label="Flecha abajo">↓</button>
+                  <button type="button" class="key" data-k="ArrowRight" aria-label="Flecha derecha">→</button>
+                </div>
+                <div class="actions">
+                  <button type="button" class="key" data-k="Shift">Shift<small>saltar</small></button>
+                  <button type="button" class="key" data-k="Control">Ctrl<small>correr</small></button>
+                  <button type="button" class="key" data-k=" ">Espacio<small>especial</small></button>
+                  <button type="button" class="key" data-k="Backspace">Retroceso<small>reserva</small></button>
+                  <button type="button" class="key" data-k="Enter">Enter<small>pausa</small></button>
+                </div>
+              </div>
+              <p class="key-out pixel" data-keyout aria-live="polite">PULSA UNA TECLA</p>
+              <p class="note">Se cambian en <b>Opciones › Teclado</b>. También funciona con mando.</p>
+            </article>
+
+            <article class="tut-page" hidden>
+              <h3><svg class="ic"><use href="icons.svg#trophy"/></svg> Cómo se gana</h3>
+              <ol class="todo">
+                <li>Llega a la <b>puerta</b> de cada nivel. El siguiente es aleatorio y más difícil.</li>
+                <li>Tienes <b>4 puntos de salud</b>. Los champiñones curan. <b>No hay vidas.</b></li>
+                <li>Si te quedas sin salud vuelves al nivel 1. Solo se guarda tu <b>récord</b>.</li>
+              </ol>
+              <div class="hp" data-hp>
+                <div class="hearts" aria-live="polite"></div>
+                <div class="hp-actions">
+                  <button type="button" class="btn btn-ghost btn-sm" data-hit><img src="img/game/goomba.webp" alt="" width="24" height="24" class="px"> Recibir golpe</button>
+                  <button type="button" class="btn btn-ghost btn-sm" data-heal><img src="img/game/mushroom.webp" alt="" width="24" height="24" class="px"> Champiñón</button>
+                </div>
+                <p class="pixel hp-msg" data-hpmsg>SALUD 4/4</p>
+              </div>
+            </article>
+
+            <article class="tut-page" hidden>
+              <h3><svg class="ic"><use href="icons.svg#gift"/></svg> Tus viewers deciden</h3>
+              <ol class="todo">
+                <li>Abre el launcher <b>R64 Warp Zone</b> y conecta tu directo (mira su tutorial).</li>
+                <li>Cada regalo lanza algo en tu partida, con el nombre de quien lo mandó.</li>
+              </ol>
+              <p class="hint"><b>Pruébalo:</b> manda un regalo.</p>
+              <div class="gifts" data-gifts>
+                <button type="button" data-a="bulletbill" data-n="Ana">Rosa</button>
+                <button type="button" data-a="koopa" data-n="Leo">GG</button>
+                <button type="button" data-a="boo" data-n="Sofi">Finger Heart</button>
+                <button type="button" data-a="chainchomp" data-n="Max">Corgi</button>
+                <button type="button" data-a="starman" data-n="Luz">Hand Hearts</button>
+                <button type="button" data-a="door" data-n="Pepe">Galaxy</button>
+              </div>
+              <div class="arena" data-arena aria-live="polite"><p class="pixel">ESPERANDO REGALOS...</p></div>
+            </article>
+
+            <div class="tut-nav">
+              <button type="button" class="btn btn-ghost btn-sm" data-prev><svg class="ic"><use href="icons.svg#prev"/></svg> Atrás</button>
+              <span class="pixel count">1/4</span>
+              <button type="button" class="btn btn-coin btn-sm" data-next>Siguiente <svg class="ic"><use href="icons.svg#next"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── DESCARGA Y SOPORTE ──────────────────────────────────── -->
+    <section class="section support" id="descargas" aria-labelledby="sup-title">
+      <div class="wrap">
+        <h2 id="sup-title" class="h2 center">¡Dale clic, master!</h2>
+        <div class="boss-zone reveal">
+        <div class="boss-clip" aria-hidden="true"><img class="boss" src="img/ry-garras.webp" width="700" height="467" alt="" loading="lazy"></div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-ic"><svg class="ic"><use href="icons.svg#download"/></svg></span>
+            <h3>Descarga</h3>
+            <p>Cada versión sale en <strong>Releases</strong> con su instalador o su zip.</p>
+            <a class="link" data-link="releases" href="#" target="_blank" rel="noopener">Ver releases →</a>
+          </li>
+          <li class="step">
+            <span class="step-ic ic-red"><svg class="ic"><use href="icons.svg#gamepad"/></svg></span>
+            <h3>Juega en directo</h3>
+            <p>Conecta tu TikTok LIVE y deja que tus viewers decidan qué pasa en la partida.</p>
+            <a class="link" href="#tutoriales">Ver el tutorial →</a>
+          </li>
+          <li class="step">
+            <span class="step-ic ic-green"><svg class="ic"><use href="icons.svg#bug"/></svg></span>
+            <h3>Reporta un bug</h3>
+            <p>¿Algo falla o tienes una idea? Abre un <strong>Issue</strong> y lo reviso.</p>
+            <a class="link" data-link="issues" href="#" target="_blank" rel="noopener">Abrir un Issue →</a>
+          </li>
+        </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FINAL ───────────────────────────────────────────────── -->
+    <section class="finale" aria-labelledby="fin-title">
+      <div class="wrap finale-grid">
+      <div class="finale-text">
+        <h2 id="fin-title" class="h2">¿Listo para el siguiente nivel?</h2>
+        <p class="sub">Descargas, novedades y reportes de bugs: todo en un mismo sitio.<br><small>Pista: hay un código secreto que activa el modo giga pro.</small></p>
+        <a class="btn btn-coin btn-lg" data-link="github" href="https://github.com/RyVack64" target="_blank" rel="noopener">github.com/RyVack64</a>
+      </div>
+      <div class="stage">
+        <img class="cool" src="img/ry-gafas.webp" width="760" height="900" loading="lazy" alt="Ryvack64 con gafas de sol, brazos en jarra">
+      </div>
+      </div>
+    </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p><span class="brand-name small logo-name">RYVACK64</span> · el más giga pro · © <span id="year">2026</span></p>
+    <p class="fine">Los juegos de Mario son fan games gratuitos y sin ánimo de lucro: Mario y sus personajes son © de Nintendo.</p>
+  </footer>
+
+  <div class="giga" id="giga" role="status" aria-live="polite" hidden><p class="pixel">MODO GIGA PRO ACTIVADO</p></div>
+  <script src="app.js?v=20261203014222" defer></script>
+</body>
+</html>
