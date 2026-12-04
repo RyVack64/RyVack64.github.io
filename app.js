@@ -5,10 +5,10 @@ const CONFIG = {
   // Enlaces de GitHub (repositorio de descargas y reporte de bugs).
   links: {
     github: 'https://github.com/RyVack64',
-    launcher: 'https://github.com/RyVack64/R64-Warp-Zone/releases/tag/launcher-v0.1.0',
-    roguelike: 'https://github.com/RyVack64/R64-Warp-Zone/releases/tag/mario-roguelike-r64-v1.1.3',
-    launcherAndroid: 'https://github.com/RyVack64/R64-Warp-Zone/releases/tag/launcher-v0.3.1',
-    roguelikeAndroid: 'https://github.com/RyVack64/R64-Warp-Zone/releases/tag/mario-roguelike-r64-v1.1.3',
+    launcher: 'https://github.com/RyVack64/R64-Warp-Zone/releases',
+    roguelike: 'https://github.com/RyVack64/R64-Warp-Zone/releases',
+    launcherAndroid: 'https://github.com/RyVack64/R64-Warp-Zone/releases',
+    roguelikeAndroid: 'https://github.com/RyVack64/R64-Warp-Zone/releases',
     releases: 'https://github.com/RyVack64/R64-Warp-Zone/releases',
     issues: 'https://github.com/RyVack64/R64-Warp-Zone/issues/new/choose',
   },
