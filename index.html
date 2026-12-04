@@ -172,9 +172,11 @@
 
         <div class="tabs" role="tablist" aria-label="Tutorial de">
           <button class="tab" role="tab" id="tab-launcher" aria-controls="tut-launcher" aria-selected="true">
-            <svg class="ic"><use href="icons.svg#plug"/></svg> R64 Warp Zone</button>
+            <svg class="ic"><use href="icons.svg#plug"/></svg> R64 Warp Zone · PC</button>
           <button class="tab" role="tab" id="tab-game" aria-controls="tut-game" aria-selected="false" tabindex="-1">
             <svg class="ic"><use href="icons.svg#gamepad"/></svg> Mario Roguelike R64</button>
+          <button class="tab" role="tab" id="tab-android" aria-controls="tut-android" aria-selected="false" tabindex="-1">
+            <svg class="ic"><use href="icons.svg#phone"/></svg> Todo en el móvil</button>
         </div>
 
         <!-- Launcher -->
@@ -352,6 +354,83 @@
             <div class="tut-nav">
               <button type="button" class="btn btn-ghost btn-sm" data-prev><svg class="ic"><use href="icons.svg#prev"/></svg> Atrás</button>
               <span class="pixel count">1/4</span>
+              <button type="button" class="btn btn-coin btn-sm" data-next>Siguiente <svg class="ic"><use href="icons.svg#next"/></svg></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Android: juego y launcher en el mismo móvil -->
+        <div class="tut" id="tut-android" role="tabpanel" aria-labelledby="tab-android" data-tut hidden>
+          <ol class="tut-steps">
+            <li><button type="button"><span class="n">1</span>Instala las dos apps</button></li>
+            <li><button type="button"><span class="n">2</span>Que Android no lo corte</button></li>
+            <li><button type="button"><span class="n">3</span>Prepara todo antes</button></li>
+            <li><button type="button"><span class="n">4</span>El overlay flotante</button></li>
+            <li><button type="button"><span class="n">5</span>¡A tu directo!</button></li>
+          </ol>
+          <div class="tut-stage">
+            <div class="peek" aria-hidden="true"><img src="img/ry-asomado.webp" width="570" height="700" alt="" loading="lazy"></div>
+            <div class="progress"><i></i></div>
+
+            <article class="tut-page">
+              <h3><svg class="ic"><use href="icons.svg#download"/></svg> Instala las dos apps</h3>
+              <p class="note" style="margin:0 0 16px">En Android no necesitas PC: el <b>launcher</b> y el <b>juego</b> van en el mismo móvil. Las dos son <b>beta</b>.</p>
+              <ol class="todo">
+                <li>Desde el móvil, baja los dos APK: el del launcher <b>R64 Warp Zone</b> y el del juego <b>Mario Roguelike R64</b>.</li>
+                <li>Al abrirlos, Android te pedirá permiso para <b>instalar apps desconocidas</b> desde el navegador. Es normal: no vienen de Google Play.</li>
+                <li>Si ya tenías una versión anterior, se instala <b>encima</b> sin perder tu récord ni tus ajustes.</li>
+              </ol>
+              <div class="cta-row">
+                <a class="btn btn-coin btn-sm" data-link="launcherAndroid" href="#" target="_blank" rel="noopener"><svg class="ic"><use href="icons.svg#download"/></svg> Launcher Android</a>
+                <a class="btn btn-coin btn-sm" data-link="roguelikeAndroid" href="#" target="_blank" rel="noopener"><svg class="ic"><use href="icons.svg#download"/></svg> Juego Android</a>
+              </div>
+            </article>
+
+            <article class="tut-page" hidden>
+              <h3><svg class="ic"><use href="icons.svg#zap"/></svg> Que Android no lo corte</h3>
+              <ol class="todo">
+                <li>Mientras juegas, el launcher se queda <b>detrás</b> y sigue conectado a tu directo.</li>
+                <li>Abre el launcher: si sale el aviso de batería, pulsa <b>Quitar restricción</b> (también en <b>Ajustes › Funcionar en segundo plano</b>).</li>
+                <li>En OPPO, Xiaomi o Samsung activa además <b>Permitir actividad en segundo plano</b> para R64 Warp Zone.</li>
+              </ol>
+              <p class="note">Si te saltas esto, Android puede cortar la conexión con el directo cuando apagas la pantalla o tienes el juego delante.</p>
+            </article>
+
+            <article class="tut-page" hidden>
+              <h3><svg class="ic"><use href="icons.svg#sliders"/></svg> Prepara todo antes</h3>
+              <p class="note" style="margin:0 0 16px"><b>Clave en el móvil:</b> Android <b>pausa el juego cuando lo minimizas</b>. Mientras está minimizado no recibe regalos y <b>Probar conexión</b> no le llega, aunque esté abierto.</p>
+              <ol class="todo">
+                <li>Configura el launcher <b>antes</b> de empezar: tu <b>clave de Euler Stream</b> (en Ajustes) y tus <b>reglas</b> (igual que en el tutorial de PC).</li>
+                <li>No hace falta tocar el puerto: el juego y el launcher ya vienen con el <code>8765</code>.</li>
+                <li>Si vuelves al juego a mitad de un nivel, aparece en <b>PAUSA</b>: pulsa Continuar y sigue.</li>
+              </ol>
+            </article>
+
+            <article class="tut-page" hidden>
+              <h3><svg class="ic"><use href="icons.svg#layers"/></svg> El overlay flotante</h3>
+              <p class="note" style="margin:0 0 16px">En el móvil no hay OBS ni TikTok LIVE Studio. Por eso el launcher de Android pone el overlay <b>encima de todas las apps</b>: al compartir tu pantalla, tus viewers lo ven aunque el juego ni siquiera esté abierto.</p>
+              <ol class="todo">
+                <li>En el launcher abre <b>Juegos › Mario Roguelike R64 › Overlay</b>. Arriba verás la tarjeta <b>Overlay flotante en este móvil</b>: pulsa <b>Dar permiso</b> y activa R64 Warp Zone en <b>Mostrar sobre otras apps</b> (o <b>Aparecer sobre otras aplicaciones</b>).</li>
+                <li>¿Dice <b>acceso denegado</b>? Android 13+ lo bloquea en apps que no vienen de Google Play. Pulsa <b>Información de la app</b>, toca los <b>tres puntos ⋮</b> de arriba a la derecha › <b>Permitir ajustes restringidos</b> y vuelve a pulsar <b>Dar permiso</b>. Si no ves esa opción, intenta dar el permiso una vez y vuelve a mirar.</li>
+                <li>Pulsa <b>Mostrar encima de todas las apps</b>. En <b>Más › Overlay flotante</b> puedes pegar la URL de otros overlays: cada uno es una <b>capa</b> que enciendes o apagas.</li>
+                <li>Desde cualquier app, encima del juego: <b>arrastra el overlay con un dedo</b> para moverlo y <b>pellízcalo con dos</b> para hacerlo más grande o más pequeño. Ponlo donde no tape el joystick ni los botones.</li>
+              </ol>
+              <p class="note">Al tocar el overlay lo mueves, no el juego. ¿Tu overlay ocupa media pantalla? Activa <b>Fijar capas</b> en el launcher: los toques pasan al juego (por eso la opacidad llega como mucho al 80 %, un límite de Android).</p>
+            </article>
+
+            <article class="tut-page" hidden>
+              <h3><svg class="ic"><use href="icons.svg#play"/></svg> ¡A tu directo!</h3>
+              <ol class="todo">
+                <li>En el launcher, en <b>En vivo</b>, escribe tu usuario y pulsa <b>Conectar</b> cuando ya estés en directo.</li>
+                <li>En la app de TikTok inicia el LIVE <b>compartiendo la pantalla</b> (la opción de juego móvil).</li>
+                <li>Abre <b>Mario Roguelike R64</b> y <b>déjalo en pantalla</b>. Juegas con el joystick de la izquierda y los botones A y B.</li>
+              </ol>
+              <p class="note">Si algo falla en tu móvil, <a class="link" data-link="issues" href="#" target="_blank" rel="noopener">abre un Issue</a> con la marca y el modelo.</p>
+            </article>
+
+            <div class="tut-nav">
+              <button type="button" class="btn btn-ghost btn-sm" data-prev><svg class="ic"><use href="icons.svg#prev"/></svg> Atrás</button>
+              <span class="pixel count">1/5</span>
               <button type="button" class="btn btn-coin btn-sm" data-next>Siguiente <svg class="ic"><use href="icons.svg#next"/></svg></button>
             </div>
           </div>

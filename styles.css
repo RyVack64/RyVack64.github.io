@@ -474,3 +474,6 @@ body.giga-on .title { animation: rainbow 1.2s linear infinite; }
   .reveal { opacity: 1; transform: none; }
   .glyph-rain { display: none; }
 }
+
+.cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.cta-row .btn { margin-top: 0; }

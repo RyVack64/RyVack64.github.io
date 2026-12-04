@@ -7,7 +7,7 @@ const CONFIG = {
     github: 'https://github.com/RyVack64',
     launcher: 'https://github.com/RyVack64/R64-Warp-Zone/releases/tag/launcher-v0.1.0',
     roguelike: 'https://github.com/RyVack64/R64-Warp-Zone/releases/tag/mario-roguelike-r64-v1.0.1',
-    launcherAndroid: 'https://github.com/RyVack64/R64-Warp-Zone/releases/tag/launcher-v0.2.1',
+    launcherAndroid: 'https://github.com/RyVack64/R64-Warp-Zone/releases/tag/launcher-v0.3.0',
     roguelikeAndroid: 'https://github.com/RyVack64/R64-Warp-Zone/releases/tag/mario-roguelike-r64-v1.1.2',
     releases: 'https://github.com/RyVack64/R64-Warp-Zone/releases',
     issues: 'https://github.com/RyVack64/R64-Warp-Zone/issues/new/choose',
@@ -249,7 +249,7 @@ tabs.forEach((t, k) => {
   })
 })
 document.querySelectorAll('[data-tutorial]').forEach((a) => a.addEventListener('click', () => {
-  selectTab($(a.dataset.tutorial === 'game' ? '#tab-game' : '#tab-launcher'))
+  selectTab($({ game: '#tab-game', android: '#tab-android' }[a.dataset.tutorial] || '#tab-launcher'))
 }))
 
 // Aviso de Windows simulado
