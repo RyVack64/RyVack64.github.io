@@ -324,6 +324,9 @@ button:disabled { cursor: not-allowed; }
   transition: transform .12s, box-shadow .12s, border-color .12s; }
 /* Toda la tarjeta es clicable: el enlace se estira para cubrirla entera */
 .boss-zone .step .link::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+/* Pasos con un enlace por programa: cada enlace es clicable por separado */
+.boss-zone .step.step-multi .link { display: block; margin-top: 8px; }
+.boss-zone .step.step-multi .link::after { content: none; }
 .boss-zone .step:hover { transform: translateY(-4px); box-shadow: 0 12px 0 var(--ink); border-color: var(--yellow); }
 .boss-zone .step:active { transform: translateY(4px); box-shadow: 0 4px 0 var(--ink); }
 .boss-zone .step:has(.link:focus-visible) { outline: 3px solid var(--yellow); outline-offset: 4px; }
